@@ -1,5 +1,3 @@
-# File system layout
-
 The Spicy plugin for Zeek needs to support a few different deployment options: dynamic and static builds, running outside the installation and build directories, and installation through `zkg`. The following summarizes where files are located and searched in each of these models.
 
 ## Dynamic plugin (default)
